@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Batch generator for the Cut Craft "Wood 3D" icon set using the Gemini API
+Batch generator for the PowerWhittle "Wood 3D" icon set using the Gemini API
 (gemini-3.1-flash-image) with your GEMINI_API_KEY (GDP / Google Cloud / AI Studio).
 
 Reads ~/Downloads/cut-craft-wood-3d-icon-brief.md, skips Phase 3 and
@@ -41,7 +41,7 @@ DEFAULT_OUT = iconkit.ICONS
 DEFAULT_MODEL = "gemini-3.1-flash-image"
 
 MASTER_STYLE_PROMPT = """\
-Cut Craft "Wood 3D" icon style. A single, clear object on a flat pure magenta (#FF00FF) \
+PowerWhittle "Wood 3D" icon style. A single, clear object on a flat pure magenta (#FF00FF) \
 background edge to edge (no gradient, no shadow on the magenta, no checkerboard), centred, \
 filling about 80% of a square canvas with an even empty margin on all sides. Soft, rounded \
 3D forms, like small objects carved from smooth light maple and finished with satin varnish; \
@@ -52,7 +52,7 @@ darker shade of its own colour, about 1/16 of the canvas wide), so the icon read
 light grey and near-black toolbars. Front or three-quarter view, gentle perspective, no \
 extreme angles. Bold, simple silhouette; few parts; thick strokes (at least 1/12 of canvas); \
 no fine lines, no tiny text, no noise, no photo realism, no busy wood grain (a faint, large \
-grain at most). Colours only from the Cut Craft palette: wood (#F2D3A2 light, #D9A86C mid, \
+grain at most). Colours only from the PowerWhittle palette: wood (#F2D3A2 light, #D9A86C mid, \
 #A8743D dark), accent blue #2F6FD6 for drawn lines, shapes and selection, toolpath green \
 #23985A for cutting paths, action orange #F28C1E for arrows and active marks, red #D64541 \
 only for delete/stop/laser, grey #8E99A6 for switched-off states, white #FFFFFF for paper \
@@ -266,7 +266,7 @@ def call_gemini_image(
 
     parts = []
     if ref_parts:
-        parts.append({"text": "Style reference icons from this exact Cut Craft Wood 3D icon set:"})
+        parts.append({"text": "Style reference icons from this exact PowerWhittle Wood 3D icon set:"})
         parts.extend(ref_parts)
     parts.append({"text": prompt_text})
 
@@ -360,7 +360,7 @@ def build_folder_sheet(out_root: Path, folder: str, items: list[dict]) -> Path |
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate Cut Craft Wood 3D icons via Gemini API.")
+    parser = argparse.ArgumentParser(description="Generate PowerWhittle Wood 3D icons via Gemini API.")
     parser.add_argument("--brief", type=Path, default=DEFAULT_BRIEF)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--model", default=DEFAULT_MODEL)
