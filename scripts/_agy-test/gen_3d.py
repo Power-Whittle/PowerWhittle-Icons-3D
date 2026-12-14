@@ -28,7 +28,7 @@ FIX_ROUNDS = [ROOT / "_3d-flat-forward" / r for r in ("fix", "fix2", "fix3")]
 PACE = ["crawl", "walk", "run", "sprint"]
 
 STYLE = """\
-Cut Craft "3D Icons" style, STRICTLY STRAIGHT-ON FRONT VIEW (dead-on orthographic front elevation, \
+PowerWhittle "3D Icons" style, STRICTLY STRAIGHT-ON FRONT VIEW (dead-on orthographic front elevation, \
 0-degree rotation, square to the camera: NO three-quarter angle, NO isometric tilt, NO rotated \
 perspective). Flat pure magenta (#FF00FF) background edge to edge (no gradient, no shadow on the \
 magenta, no checkerboard), centred, filling about {fill} of a {canvas} canvas with an even empty margin. \
@@ -38,7 +38,7 @@ shadow onto the background. All shading is a darker shade of each part's own col
 pink or purple. Every shape has a crisp darker edge (a slightly darker shade of its own colour, about \
 1/16 of the canvas wide), so the icon reads on both light grey and near-black toolbars. Bold, simple \
 silhouette; few parts; thick strokes; no fine lines, no tiny text, no noise, no photo realism. Colours \
-only from the Cut Craft palette: tan (#F2D3A2 light, #D9A86C mid, #A8743D dark), accent blue #2F6FD6 \
+only from the PowerWhittle palette: tan (#F2D3A2 light, #D9A86C mid, #A8743D dark), accent blue #2F6FD6 \
 for drawn lines, shapes and selection, toolpath green #23985A for cutting paths, action orange #F28C1E \
 for arrows and active marks, red #D64541 only for delete/stop/laser, grey #8E99A6 for switched-off \
 states, white #FFFFFF for paper and symbols on discs."""

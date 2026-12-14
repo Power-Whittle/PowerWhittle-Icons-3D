@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Batch generator for the missing Cut Craft "Wood 3D" icons described in
+Batch generator for the missing PowerWhittle "Wood 3D" icons described in
 ~/Downloads/missing-icons.md:
   - Group A: 12 new square (1024x1024) button icons
   - Group B: 32 wide 2:1 (1024x512) tip pictures (NO text/letters/numbers)
@@ -37,7 +37,7 @@ DEFAULT_CURRENT = iconkit.APP_ICONS
 DEFAULT_MODEL = "gemini-3.1-flash-image"
 
 SQUARE_STYLE_PROMPT = """\
-Cut Craft "Wood 3D" icon style. A single, clear object on a flat pure magenta (#FF00FF) \
+PowerWhittle "Wood 3D" icon style. A single, clear object on a flat pure magenta (#FF00FF) \
 background edge to edge (no gradient, no shadow on the magenta, no checkerboard), centred, \
 filling about 80% of a square canvas with an even empty margin on all sides. Soft, rounded \
 3D forms, like small objects carved from smooth light maple and finished with satin varnish; \
@@ -48,14 +48,14 @@ darker shade of its own colour, about 1/16 of the canvas wide), so the icon read
 light grey and near-black toolbars. Front or three-quarter view, gentle perspective, no \
 extreme angles. Bold, simple silhouette; few parts; thick strokes (at least 1/12 of canvas); \
 no fine lines, no tiny text, no noise, no photo realism, no busy wood grain (a faint, large \
-grain at most). Colours only from the Cut Craft palette: wood (#F2D3A2 light, #D9A86C mid, \
+grain at most). Colours only from the PowerWhittle palette: wood (#F2D3A2 light, #D9A86C mid, \
 #A8743D dark), accent blue #2F6FD6 for drawn lines, shapes and selection, toolpath green \
 #23985A for cutting paths, action orange #F28C1E for arrows and active marks, red #D64541 \
 only for delete/stop/laser, grey #8E99A6 for switched-off states, white #FFFFFF for paper \
 and symbols on discs. Same look, same light and same scale as the attached style reference icons."""
 
 WIDE_STYLE_PROMPT = """\
-Cut Craft "Wood 3D" illustration style on a WIDE 2:1 horizontal canvas. A clean, clear \
+PowerWhittle "Wood 3D" illustration style on a WIDE 2:1 horizontal canvas. A clean, clear \
 diagram or scene on a flat pure magenta (#FF00FF) background edge to edge (no gradient, no \
 shadow on the magenta, no checkerboard, no outer frame), centred, filling about 85% of the \
 wide 2:1 canvas with an even empty margin on all sides. Soft, rounded 3D forms, like small \
@@ -65,7 +65,7 @@ LEFT: highlights on top-left edges, gentle shading toward the bottom right. No f
 onto the magenta background. Every shape has a crisp darker edge (a slightly darker shade \
 of its own colour), so it reads clearly on both light grey and dark charcoal panels. Clean, \
 simple silhouettes; bold readable shapes; no photo realism, no busy wood grain (a faint, \
-large grain at most). Colours only from the Cut Craft palette: wood (#F2D3A2 light, #D9A86C \
+large grain at most). Colours only from the PowerWhittle palette: wood (#F2D3A2 light, #D9A86C \
 mid, #A8743D dark), accent blue #2F6FD6 for drawn lines, shapes and UI windows, toolpath \
 green #23985A for cutting paths and ticks, action orange #F28C1E for measuring arrows, \
 highlights and active marks, red #D64541 only for warnings/errors/common lines, grey #8E99A6 \
@@ -73,7 +73,7 @@ for neutral/inactive elements, white #FFFFFF for paper/cards/blanks. Same look a
 as the attached Wood 3D style reference icons."""
 
 SQUARE_STRAIGHT_STYLE_PROMPT = """\
-Cut Craft "Wood 3D" icon style, STRICTLY STRAIGHT-ON FRONT VIEW (dead-on orthographic front \
+PowerWhittle "Wood 3D" icon style, STRICTLY STRAIGHT-ON FRONT VIEW (dead-on orthographic front \
 elevation, 0-degree rotation, completely square to the camera — NO three-quarter angle, NO \
 isometric tilt, NO rotated perspective). A single, clear object on a flat pure magenta (#FF00FF) \
 background edge to edge (no gradient, no shadow on the magenta, no checkerboard), centred, \
@@ -85,14 +85,14 @@ toward the bottom right. No floor shadow onto the magenta background. Every shap
 darker edge (a slightly darker shade of its own colour, about 1/16 of the canvas wide), so the \
 icon reads on both light grey and near-black toolbars. Bold, simple silhouette; few parts; thick \
 strokes (at least 1/12 of canvas); no fine lines, no tiny text, no noise, no photo realism, no \
-busy wood grain (a faint, large grain at most). Colours only from the Cut Craft palette: wood \
+busy wood grain (a faint, large grain at most). Colours only from the PowerWhittle palette: wood \
 (#F2D3A2 light, #D9A86C mid, #A8743D dark), accent blue #2F6FD6 for drawn lines, shapes and \
 selection, toolpath green #23985A for cutting paths, action orange #F28C1E for arrows and active \
 marks, red #D64541 only for delete/stop/laser, grey #8E99A6 for switched-off states, white \
 #FFFFFF for paper and symbols on discs."""
 
 WIDE_STRAIGHT_STYLE_PROMPT = """\
-Cut Craft "Wood 3D" illustration style on a WIDE 2:1 horizontal canvas, STRICTLY STRAIGHT-ON \
+PowerWhittle "Wood 3D" illustration style on a WIDE 2:1 horizontal canvas, STRICTLY STRAIGHT-ON \
 FRONT VIEW (dead-on orthographic front elevation, 0-degree rotation, completely square to the \
 camera — NO three-quarter angle, NO isometric tilt, NO rotated perspective). A clean, clear \
 diagram or scene on a flat pure magenta (#FF00FF) background edge to edge (no gradient, no \
@@ -104,7 +104,7 @@ key light from the TOP LEFT: highlights on top-left bevels, gentle shading towar
 right. No floor shadow onto the magenta background. Every shape has a crisp darker edge (a \
 slightly darker shade of its own colour), so it reads clearly on both light grey and dark \
 charcoal panels. Clean, simple silhouettes; bold readable shapes; no photo realism, no busy \
-wood grain (a faint, large grain at most). Colours only from the Cut Craft palette: wood \
+wood grain (a faint, large grain at most). Colours only from the PowerWhittle palette: wood \
 (#F2D3A2 light, #D9A86C mid, #A8743D dark), accent blue #2F6FD6 for drawn lines, shapes and \
 UI windows, toolpath green #23985A for cutting paths and ticks, action orange #F28C1E for \
 measuring arrows, highlights and active marks, red #D64541 only for warnings/errors/common \
@@ -349,7 +349,7 @@ def build_prompt_and_parts(
             parts.append(
                 {
                     "text": (
-                        "Material & colour references from the Cut Craft Wood 3D icon set "
+                        "Material & colour references from the PowerWhittle Wood 3D icon set "
                         "(use ONLY for satin-varnished maple/enamel texture, lighting, dark rim edge, "
                         "and palette — DO NOT copy their tilted/three-quarter camera angle; "
                         "render the new icon strictly STRAIGHT-ON front-facing):"
@@ -357,7 +357,7 @@ def build_prompt_and_parts(
                 }
             )
         else:
-            parts.append({"text": "Style reference icons from this exact Cut Craft Wood 3D icon set:"})
+            parts.append({"text": "Style reference icons from this exact PowerWhittle Wood 3D icon set:"})
         parts.extend(ref_parts)
 
     # Extra Wood 3D peers for consistency
@@ -597,7 +597,7 @@ def build_group_sheet(out_root: Path, sheet_name: str, items: list[dict], wide: 
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate missing Cut Craft Wood 3D icons from missing-icons.md.")
+    parser = argparse.ArgumentParser(description="Generate missing PowerWhittle Wood 3D icons from missing-icons.md.")
     parser.add_argument("--md", type=Path, default=DEFAULT_MISSING_MD)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--current-dir", type=Path, default=DEFAULT_CURRENT)
